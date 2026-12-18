@@ -1,0 +1,9 @@
+.git
+.github
+.codex
+tests
+ts
+rust/target
+node_modules
+dist
+.venv
