@@ -7,6 +7,8 @@
 
 Use ChatGPT / Codex OAuth as a local OpenAI-compatible API server.
 
+> **Self-hosted packages:** TrueNAS SCALE app in [`truenas-packages`](https://github.com/hongkongkiwi-selfhosted/truenas-packages/tree/main/apps/codex-as-api) · OPNsense plugin in [`opnsense-os-codex-as-api`](https://github.com/hongkongkiwi-selfhosted/opnsense-os-codex-as-api) · container image `ghcr.io/hongkongkiwi-ai-lab/codex-as-api`.
+
 ## Features
 
 - **OpenAI & Anthropic compatible** — Responses (`/v1/responses`, `/v1/responses/compact`), Chat Completions, Messages, and `GET /v1/models` with model retrieval by ID
